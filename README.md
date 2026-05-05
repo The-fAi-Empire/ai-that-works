@@ -487,3 +487,4 @@ Before joining, get familiar with our toolkit:
     </td><td><div style="padding: 8px 0; line-height: 1.5;">LLMs are great at classification from 5, 10, maybe even 50 categories. But how do we deal with situations when we have over 1000? Perhaps it's an ever changing list of categories?</div></td></tr>
 </tbody>
 </table>
+
